@@ -13,13 +13,11 @@ export const Home = () => {
     <>
       <Header />
 
-      <main className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-12">
-        <div className="space-y-16 lg:space-y-24">
-          <HeroSection />
-          <Proyectos />
-          <Tecnologias />
-          <Contacto />
-        </div>
+      <main className="space-y-16 lg:space-y-24">
+        <HeroSection />
+        <Proyectos />
+        <Tecnologias />
+        <Contacto />
       </main>
 
       <Footer />

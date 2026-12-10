@@ -127,7 +127,8 @@ export const Proyectos = () => {
   ];
 
   return (
-    <section id="projects" className="scroll-mt-28 px-6 py-16">
+    <section id="projects" className="scroll-mt-28 py-16">
+      <div className="container">
       <h2 className="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-[#c522a2] via-[#3b82f6] to-[#8b5cf6] bg-clip-text text-transparent">
         Mis Proyectos
       </h2>
@@ -166,7 +167,7 @@ export const Proyectos = () => {
           },
         }}
         modules={[EffectCoverflow, Autoplay]}
-        className="px-8 md:px-16 py-16 md:py-28"
+        className="py-16 md:py-28"
       >
         {proyectos.map((proyecto) => (
           <SwiperSlide key={proyecto.id} className="h-full">
@@ -235,6 +236,7 @@ export const Proyectos = () => {
           </SwiperSlide>
         ))}
       </Swiper>
+      </div>
     </section>
   );
 };

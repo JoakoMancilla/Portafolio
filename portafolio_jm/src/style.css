@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+@utility container {
+  @apply mx-auto w-full max-w-full px-3 sm:max-w-3xl sm:px-6 lg:max-w-5xl lg:px-8 xl:max-w-7xl;
+}
+
 @keyframes shimmer {
   0% { background-position: 0% center; }
   100% { background-position: 200% center; }

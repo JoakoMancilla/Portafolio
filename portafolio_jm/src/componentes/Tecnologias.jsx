@@ -26,21 +26,23 @@ const tecnologias = [
 
 export const Tecnologias = () => {
   return (
-    <section id='skills' className="scroll-mt-28 px-8 py-16">
-      <h2 className="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-[#c522a2] via-[#3b82f6] to-[#8b5cf6] bg-[length:200%_auto] bg-clip-text text-transparent animate-[shimmer_3s_linear_infinite]">
-        Tecnologías usadas
-      </h2>
+    <section id='skills' className="scroll-mt-28 py-16">
+      <div className="container">
+        <h2 className="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-[#c522a2] via-[#3b82f6] to-[#8b5cf6] bg-[length:200%_auto] bg-clip-text text-transparent animate-[shimmer_3s_linear_infinite]">
+          Tecnologías usadas
+        </h2>
 
-      <div className="grid max-w-6xl mx-auto grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-        {tecnologias.map((tech, index) => (
-          <div
-            key={index}
-            className="flex flex-col items-center justify-center gap-3 p-6 rounded-xl bg-white/5 border border-white/10 backdrop-blur-md hover:scale-105 hover:border-white/20 transition-all duration-300"
-          >
-            <div className={`text-5xl ${tech.color}`}>{tech.icono}</div>
-            <p className="text-sm font-semibold text-center text-gray-200">{tech.nombre}</p>
-          </div>
-        ))}
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+          {tecnologias.map((tech, index) => (
+            <div
+              key={index}
+              className="flex flex-col items-center justify-center gap-3 p-6 rounded-xl bg-white/5 border border-white/10 backdrop-blur-md hover:scale-105 hover:border-white/20 transition-all duration-300"
+            >
+              <div className={`text-5xl ${tech.color}`}>{tech.icono}</div>
+              <p className="text-sm font-semibold text-center text-gray-200">{tech.nombre}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   )

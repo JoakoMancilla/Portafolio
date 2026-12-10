@@ -57,7 +57,7 @@ export const Header = () => {
         ? 'bg-[#0e0e1c]/80 backdrop-blur-md border-b border-white/10 shadow-md'
         : 'bg-transparent border-b border-transparent'
     }`}>
-      <div className="flex items-center justify-between max-w-6xl px-6 py-4 mx-auto">
+      <div className="container flex items-center justify-between py-4">
         {/* Nombre */}
         <h1 className="text-2xl font-bold bg-gradient-to-r from-[#c522a2] via-[#3b82f6] to-[#8b5cf6] bg-clip-text text-transparent">
           Joaquín Mancilla
@@ -109,26 +109,28 @@ export const Header = () => {
       <nav
         className={`${
           menuOpen ? 'block' : 'hidden'
-        } absolute top-full left-0 w-full px-4 pt-2 pb-4 md:hidden`}
+        } absolute top-full left-0 w-full pt-2 pb-4 md:hidden`}
       >
-        <ul className="flex flex-col items-center gap-2 bg-[#0e0e1c]/80 backdrop-blur-md border border-white/10 rounded-2xl py-4 text-sm font-medium text-gray-400">
-          {sections.map(({ id, label }) => (
-            <li key={id}>
-              <a
-                href={`#${id}`}
-                className={`block px-5 py-2 rounded-lg transition-all duration-300 ${
-                  active === id
-                    ? 'bg-white/10 text-gray-200 shadow-[0_0_12px_-6px_rgba(139,92,246,0.6)]'
-                    : 'hover:text-gray-200'
-                }`}
-                aria-current={active === id ? 'true' : undefined}
-                onClick={() => setMenuOpen(false)}
-              >
-                {label}
-              </a>
-            </li>
-          ))}
-        </ul>
+        <div className="container">
+          <ul className="flex flex-col items-center gap-2 bg-[#0e0e1c]/80 backdrop-blur-md border border-white/10 rounded-2xl py-4 text-sm font-medium text-gray-400">
+            {sections.map(({ id, label }) => (
+              <li key={id}>
+                <a
+                  href={`#${id}`}
+                  className={`block px-5 py-2 rounded-lg transition-all duration-300 ${
+                    active === id
+                      ? 'bg-white/10 text-gray-200 shadow-[0_0_12px_-6px_rgba(139,92,246,0.6)]'
+                      : 'hover:text-gray-200'
+                  }`}
+                  aria-current={active === id ? 'true' : undefined}
+                  onClick={() => setMenuOpen(false)}
+                >
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
       </nav>
     </header>
   );
