@@ -134,6 +134,7 @@ export const Proyectos = () => {
       </h2>
 
       <Swiper
+        key="proyectos-coverflow-v2"
         effect="coverflow"
         centeredSlides
         grabCursor
@@ -146,9 +147,9 @@ export const Proyectos = () => {
           pauseOnMouseEnter: true,
         }}
         coverflowEffect={{
-          rotate: 50,
-          stretch: -20,
-          depth: 120,
+          rotate: 35,
+          stretch: -30,
+          depth: 110,
           modifier: 1,
           slideShadows: true,
         }}
@@ -167,7 +168,7 @@ export const Proyectos = () => {
           },
         }}
         modules={[EffectCoverflow, Autoplay]}
-        className="proyectos-swiper"
+        className="proyectos-swiper w-full"
       >
         {proyectos.map((proyecto) => (
           <SwiperSlide key={proyecto.id} className="h-full rounded-2xl overflow-hidden">
