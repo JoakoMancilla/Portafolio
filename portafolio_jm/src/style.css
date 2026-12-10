@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+@utility container {
+  @apply mx-auto w-full max-w-full px-3 sm:max-w-3xl sm:px-6 lg:max-w-5xl lg:px-8 xl:max-w-7xl;
+}
+
 @keyframes shimmer {
   0% { background-position: 0% center; }
   100% { background-position: 200% center; }
@@ -9,19 +13,46 @@ html {
     scroll-behavior: smooth;
 }
 
+.proyectos-swiper {
+  padding-block: 2rem !important;
+  overflow-x: clip !important;
+  overflow-y: visible !important;
+}
+
+@media (min-width: 768px) {
+  .proyectos-swiper {
+    padding-block: 2.5rem !important;
+  }
+}
+
 .swiper-wrapper {
   align-items: stretch;
 }
 
 .swiper-slide {
-  opacity: 0.5;
-  transition: all 0.4s ease;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
   height: auto !important;
+}
+
+.swiper-slide-prev,
+.swiper-slide-next {
+  opacity: 0.5;
+  pointer-events: auto;
 }
 
 .swiper-slide-active {
   opacity: 1;
-  transform: scale(1);
+  pointer-events: auto;
+}
+
+.swiper-slide-shadow,
+.swiper-slide-shadow-left,
+.swiper-slide-shadow-right,
+.swiper-slide-shadow-top,
+.swiper-slide-shadow-bottom {
+  border-radius: inherit;
 }
 
 input:-webkit-autofill,

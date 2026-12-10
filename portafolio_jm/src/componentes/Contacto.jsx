@@ -52,12 +52,13 @@ export const Contacto = () => {
   ];
 
   return (
-    <section id="contact" className="scroll-mt-28 px-8 py-16">
-      <h2 className="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-[#c522a2] via-[#3b82f6] to-[#8b5cf6] bg-[length:200%_auto] bg-clip-text text-transparent animate-[shimmer_3s_linear_infinite]">
-        Contáctame
-      </h2>
+    <section id="contact" className="scroll-mt-28 py-16">
+      <div className="container">
+        <h2 className="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-[#c522a2] via-[#3b82f6] to-[#8b5cf6] bg-[length:200%_auto] bg-clip-text text-transparent animate-[shimmer_3s_linear_infinite]">
+          Contáctame
+        </h2>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
         {/* Cards de contacto alternativas - 1/3 */}
         <div className="flex flex-col gap-4">
           {canales.map((c) => (
@@ -154,6 +155,7 @@ export const Contacto = () => {
             </div>
           )}
         </form>
+        </div>
       </div>
     </section>
   );

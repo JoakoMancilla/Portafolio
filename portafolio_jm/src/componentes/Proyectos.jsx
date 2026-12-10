@@ -127,12 +127,14 @@ export const Proyectos = () => {
   ];
 
   return (
-    <section id="projects" className="scroll-mt-28 px-6 py-16">
-      <h2 className="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-[#c522a2] via-[#3b82f6] to-[#8b5cf6] bg-clip-text text-transparent">
+    <section id="projects" className="scroll-mt-28 py-16">
+      <div className="container">
+      <h2 className="text-4xl font-bold text-center mb-4 bg-gradient-to-r from-[#c522a2] via-[#3b82f6] to-[#8b5cf6] bg-clip-text text-transparent">
         Mis Proyectos
       </h2>
 
       <Swiper
+        key="proyectos-coverflow-v2"
         effect="coverflow"
         centeredSlides
         grabCursor
@@ -145,9 +147,9 @@ export const Proyectos = () => {
           pauseOnMouseEnter: true,
         }}
         coverflowEffect={{
-          rotate: 50,
-          stretch: -20,
-          depth: 120,
+          rotate: 35,
+          stretch: -30,
+          depth: 110,
           modifier: 1,
           slideShadows: true,
         }}
@@ -166,10 +168,10 @@ export const Proyectos = () => {
           },
         }}
         modules={[EffectCoverflow, Autoplay]}
-        className="px-8 md:px-16 py-16 md:py-28"
+        className="proyectos-swiper w-full"
       >
         {proyectos.map((proyecto) => (
-          <SwiperSlide key={proyecto.id} className="h-full">
+          <SwiperSlide key={proyecto.id} className="h-full rounded-2xl overflow-hidden">
             <article className="flex flex-col h-full bg-white/5 border border-white/10 rounded-2xl shadow-md overflow-hidden">
 
               <div className="h-48 overflow-hidden rounded-t-2xl">
@@ -235,6 +237,7 @@ export const Proyectos = () => {
           </SwiperSlide>
         ))}
       </Swiper>
+      </div>
     </section>
   );
 };

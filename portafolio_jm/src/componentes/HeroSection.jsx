@@ -8,7 +8,8 @@ const cerrar = '</>';
 
 export const HeroSection = () => {
   return (
-    <section id="hero" className="scroll-mt-28 px-4 pt-24 md:pt-32 max-w-6xl mx-auto">
+    <section id="hero" className="scroll-mt-28 pt-24 md:pt-32">
+      <div className="container">
       {/* Título principal */}
       <div className="text-left">
         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black bg-gradient-to-r from-[#c522a2] via-[#3b82f6] to-[#8b5cf6] bg-clip-text text-transparent leading-tight">
@@ -58,20 +59,21 @@ export const HeroSection = () => {
       </div>
 
       {/* Imagen + sobre mí */}
-      <div className="flex flex-col lg:flex-row items-center justify-center gap-8 py-16">
+      <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12 py-16 w-full">
         <img
-          className="w-40 sm:w-56 md:w-64 lg:w-[22rem] object-contain"
+          className="w-40 sm:w-56 md:w-64 lg:w-[22rem] shrink-0 object-contain"
           src={LowPoly}
           alt="Me"
         />
 
-        <div className="relative p-6 m-4 border shadow-lg bg-gradient-to-br from-white/5 via-white/10 to-white/5 border-white/10 rounded-xl max-w-lg">
+        <div className="relative w-full lg:flex-1 p-6 sm:p-8 border shadow-lg bg-gradient-to-br from-white/5 via-white/10 to-white/5 border-white/10 rounded-xl">
           <div className="absolute -top-4 left-4 bg-[#26133D] text-purple-400 border border-purple-500 text-xs px-3 py-1 rounded-full uppercase tracking-wider shadow-md">
             Sobre mí
           </div>
           <p className="text-base sm:text-lg font-light leading-relaxed text-gray-200">
             Desarrollador Full Stack especializado en IA. Desarrollo aplicaciones web modernas con React y FastAPI, además de diseñar agentes LLM, sistemas RAG e integraciones con modelos de lenguaje para automatizar procesos y crear soluciones de negocio.          </p>
         </div>
+      </div>
       </div>
     </section>
   );
